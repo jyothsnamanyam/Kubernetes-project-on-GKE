@@ -1,4 +1,4 @@
-# Ultimate Kubernetes project on GKE
+# Kubernetes project on GKE
 
 In this Kubernetes project, we will learn how to deploy a multi microservice architectured application.
 
