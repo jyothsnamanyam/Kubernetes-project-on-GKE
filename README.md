@@ -1,6 +1,7 @@
 # Kubernetes project on GKE
 
 In this Kubernetes project, we will learn how to deploy a multi microservice architectured application.
+Code for the application https://github.com/dockersamples/example-voting-app
 
 
 
